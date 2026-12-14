@@ -1,0 +1,12 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Temporary and generated files
+*.tmp
+*.log
+__pycache__/
+.skill-validator-deps/

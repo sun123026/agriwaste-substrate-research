@@ -1,0 +1,4 @@
+interface:
+  display_name: "农林废弃物基质化科研工作流"
+  short_description: "面向研究生的科研问题、试验设计、证据综述与论文写作工作流"
+  default_prompt: "使用 $agriwaste-substrate-research 帮我把这个基质化研究想法推到可验证的试验方案。"
