@@ -1,6 +1,6 @@
 # 农林废弃物基质化科研工作流
 
-一个面向研究生的 Codex skill，用于推进农林废弃物基质化利用研究，覆盖：
+一个面向研究生的 Codex / DeepSeek Harness (DSH) Agent Skill，用于推进农林废弃物基质化利用研究，覆盖：
 
 - 原料、预处理、堆肥与腐殖化基线梳理；
 - 可证伪科学问题与竞争假设；
@@ -39,6 +39,33 @@ $agriwaste-substrate-research 我用稻壳和牛粪堆肥30天制作番茄育苗
 - `references/evidence-literature-and-writing.md`：检索式、证据矩阵、综述骨架及中英学术写作；
 - `agents/openai.yaml`：Codex 界面名称、说明和默认调用提示。
 
+## DeepSeek Harness（DSH）版本
+
+仓库同时包含可直接安装的 DSH 目录包：[dsh/agriwaste-substrate-research](dsh/agriwaste-substrate-research)。
+
+### 安装
+
+复制到项目级技能目录：
+
+``text
+<projectRoot>/.dsh/skills/agriwaste-substrate-research
+``
+
+或复制到用户级技能目录：
+
+``text
+~/.dsh/skills/agriwaste-substrate-research
+``
+
+DSH 版包含官方支持的 whenToUse、disable-model-invocation 和 user-invocable 字段，并移除了仅由 Codex 使用的 gents/openai.yaml。
+
+### 调用
+
+``text
+/agriwaste-substrate-research
+``
+
+也可以在输入 / 后从技能建议中选择；任务明确匹配时，模型也可自动加载该技能。
 ## 研究使用边界
 
 该 skill 帮助形成和检查研究方案，不替代原始数据、统计分析复核、机构伦理/安全审查或正式同行评议。涉及具体文献、法规或标准时，应回到原始来源核实。
